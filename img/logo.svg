@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 210" role="img" aria-label="Fone Lab">
+<defs>
+<path id="s" d="M25 87V23H69M25 55H61M115 20V50M165 87V23L205 87V23M279 23H235V87H279M235 55H271M60 123V187H104M126 187L150 123L174 187M136 163H164M200 187V123H228A16 16 0 0 1 228 155H200M228 155A16 16 0 0 1 228 187H200"/>
+<path id="o" d="M101 35A28 28 0 1 0 129 35"/>
+</defs>
+<g fill="none" stroke="#141414" stroke-width="28" stroke-linejoin="round"><use href="#s" stroke-linecap="square"/><use href="#o" stroke-linecap="round"/></g>
+<g fill="none" stroke="#B4F800" stroke-width="16" stroke-linejoin="round"><use href="#s" stroke-linecap="square"/><use href="#o" stroke-linecap="round"/></g>
+</svg>
